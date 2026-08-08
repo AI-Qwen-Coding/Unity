@@ -1,0 +1,25 @@
+```
+# Build artifacts
+*.meta
+Library/
+Temp/
+Build/
+
+# Dependencies
+Packages/
+node_modules/
+
+# Logs
+*.log
+
+# User settings
+*.userprefs
+*.suo
+*.user
+.vs/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
